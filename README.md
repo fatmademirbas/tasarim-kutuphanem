@@ -9,11 +9,8 @@ Akademik sanat, grafik tasarım ve görsel iletişim alanlarında güvenilir kay
 | Bölüm | İçerik |
 |---|---|
 | [Akademik Makaleler](./01-akademik-makaleler/) | Hakemli dergiler, araştırmalar ve tezler |
-| [Sanat Tarihi](./02-sanat-tarihi/) | Sanat akımları, sanatçılar ve görsel kültür |
 | [Grafik Tasarım](./03-grafik-tasarim/) | Tasarım ilkeleri, görsel iletişim ve uygulamalar |
 | [Tipografi](./04-tipografi/) | Yazı karakterleri, tipografi tarihi ve düzen |
-| [Renk ve Kompozisyon](./05-renk-ve-kompozisyon/) | Renk teorisi, kompozisyon ve görsel algı |
-| [Eğitimler ve Dersler](./06-egitimler/) | Açık dersler, eğitimler ve uygulamalı anlatımlar |
 | [Kitaplar ve PDF Kaynakları](./07-kitaplar-pdf/) | Yasal olarak paylaşılabilen kitaplar ve dokümanlar |
 
 ## Başlangıç için güvenilir kaynaklar
